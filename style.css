@@ -51,8 +51,8 @@ nav.top {
 nav.top .brand { display: flex; align-items: center; gap: 10px; color: var(--text); font-weight: 600; }
 nav.top .brand picture { display: flex; }
 nav.top .brand img { width: 32px; height: 32px; border-radius: 8px; }
-nav.top .links { display: flex; gap: 18px; font-size: 15px; }
-nav.top .links a { color: var(--secondary); }
+nav.top .links { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px 18px; font-size: 15px; }
+nav.top .links a { color: var(--secondary); white-space: nowrap; }
 nav.top .links a[aria-current="page"] { color: var(--text); font-weight: 600; }
 
 header.hero { text-align: center; padding: 40px 0 28px; }
@@ -108,7 +108,7 @@ footer a { color: var(--secondary); text-decoration: underline; }
 @media (max-width: 480px) {
   header.hero h1 { font-size: 36px; }
   header.hero p.lead { font-size: 18px; }
-  nav.top .links { gap: 14px; font-size: 14px; }
+  nav.top .links { gap: 4px 14px; font-size: 14px; }
   nav.top .brand span { display: none; }
 }
 
